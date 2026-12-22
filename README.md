@@ -320,4 +320,16 @@ Solutions to Data Structures and Algorithms problems with explanations.
 |  |
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/2333-minimum-sum-of-squared-difference) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
