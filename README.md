@@ -73,6 +73,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 | [0301-remove-invalid-parentheses](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0301-remove-invalid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0443-string-compression) |
 | [0649-dota2-senate](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
@@ -251,6 +252,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 | [0021-merge-two-sorted-lists](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0231-power-of-two) |
+| [0394-decode-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0394-decode-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -261,6 +263,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 | ------- |
 | [0020-valid-parentheses](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0032-longest-valid-parentheses) |
+| [0394-decode-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0856-score-of-parentheses) |
