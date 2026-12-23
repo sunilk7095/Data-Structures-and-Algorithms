@@ -74,6 +74,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 | [0345-reverse-vowels-of-a-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0443-string-compression) |
+| [0649-dota2-senate](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -128,6 +129,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 | ------- |
 | [0011-container-with-most-water](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0605-can-place-flowers) |
+| [0649-dota2-senate](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -330,6 +332,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
