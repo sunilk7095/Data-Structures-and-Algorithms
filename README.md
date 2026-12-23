@@ -16,6 +16,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 | [0200-number-of-islands](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0334-increasing-triplet-subsequence) |
 | [0485-max-consecutive-ones](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0605-can-place-flowers) |
@@ -129,6 +130,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
@@ -345,4 +347,8 @@ Solutions to Data Structures and Algorithms problems with explanations.
 | ------- |
 | [0901-online-stock-span](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0933-number-of-recent-calls) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
