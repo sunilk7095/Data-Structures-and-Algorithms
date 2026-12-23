@@ -267,6 +267,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 | [0678-valid-parenthesis-string](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1096-brace-expansion-ii](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -277,6 +278,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0901-online-stock-span) |
 ## Geometry
 |  |
 | ------- |
@@ -331,6 +333,7 @@ Solutions to Data Structures and Algorithms problems with explanations.
 ## Design
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
@@ -340,5 +343,6 @@ Solutions to Data Structures and Algorithms problems with explanations.
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/sunilk7095/Data-Structures-and-Algorithms/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
